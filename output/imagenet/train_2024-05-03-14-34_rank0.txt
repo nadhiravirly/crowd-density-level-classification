@@ -1,0 +1,363 @@
+2024-05-03 14:34:56,897 [INFO] - => Set up logging at output/imagenet
+2024-05-03 14:34:56,906 [INFO] - => collecting env info (might take some time)
+2024-05-03 14:35:08,349 [INFO] - 
+PyTorch version: 2.2.2+cu121
+Is debug build: False
+CUDA used to build PyTorch: 12.1
+ROCM used to build PyTorch: N/A
+
+OS: Ubuntu 22.04.4 LTS (x86_64)
+GCC version: (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0
+Clang version: Could not collect
+CMake version: version 3.22.1
+Libc version: glibc-2.35
+
+Python version: 3.10.10 | packaged by conda-forge | (main, Mar 24 2023, 20:08:06) [GCC 11.3.0] (64-bit runtime)
+Python platform: Linux-5.15.0-102-generic-x86_64-with-glibc2.35
+Is CUDA available: True
+CUDA runtime version: 12.4.131
+CUDA_MODULE_LOADING set to: LAZY
+GPU models and configuration: 
+GPU 0: NVIDIA RTX A5000
+GPU 1: NVIDIA RTX A5000
+GPU 2: Quadro RTX 5000
+GPU 3: Quadro RTX 5000
+
+Nvidia driver version: 545.23.08
+cuDNN version: Probably one of the following:
+/usr/lib/x86_64-linux-gnu/libcudnn.so.8.9.7
+/usr/lib/x86_64-linux-gnu/libcudnn.so.9.1.0
+/usr/lib/x86_64-linux-gnu/libcudnn_adv.so.9.1.0
+/usr/lib/x86_64-linux-gnu/libcudnn_adv_infer.so.8.9.7
+/usr/lib/x86_64-linux-gnu/libcudnn_adv_train.so.8.9.7
+/usr/lib/x86_64-linux-gnu/libcudnn_cnn.so.9.1.0
+/usr/lib/x86_64-linux-gnu/libcudnn_cnn_infer.so.8.9.7
+/usr/lib/x86_64-linux-gnu/libcudnn_cnn_train.so.8.9.7
+/usr/lib/x86_64-linux-gnu/libcudnn_engines_precompiled.so.9.1.0
+/usr/lib/x86_64-linux-gnu/libcudnn_engines_runtime_compiled.so.9.1.0
+/usr/lib/x86_64-linux-gnu/libcudnn_graph.so.9.1.0
+/usr/lib/x86_64-linux-gnu/libcudnn_heuristic.so.9.1.0
+/usr/lib/x86_64-linux-gnu/libcudnn_ops.so.9.1.0
+/usr/lib/x86_64-linux-gnu/libcudnn_ops_infer.so.8.9.7
+/usr/lib/x86_64-linux-gnu/libcudnn_ops_train.so.8.9.7
+/usr/local/cuda-11.0/targets/x86_64-linux/lib/libcudnn.so.8.1.0
+/usr/local/cuda-11.0/targets/x86_64-linux/lib/libcudnn_adv_infer.so.8.1.0
+/usr/local/cuda-11.0/targets/x86_64-linux/lib/libcudnn_adv_train.so.8.1.0
+/usr/local/cuda-11.0/targets/x86_64-linux/lib/libcudnn_cnn_infer.so.8.1.0
+/usr/local/cuda-11.0/targets/x86_64-linux/lib/libcudnn_cnn_train.so.8.1.0
+/usr/local/cuda-11.0/targets/x86_64-linux/lib/libcudnn_ops_infer.so.8.1.0
+/usr/local/cuda-11.0/targets/x86_64-linux/lib/libcudnn_ops_train.so.8.1.0
+HIP runtime version: N/A
+MIOpen runtime version: N/A
+Is XNNPACK available: True
+
+CPU:
+Architecture:                       x86_64
+CPU op-mode(s):                     32-bit, 64-bit
+Address sizes:                      46 bits physical, 48 bits virtual
+Byte Order:                         Little Endian
+CPU(s):                             32
+On-line CPU(s) list:                0-31
+Vendor ID:                          GenuineIntel
+Model name:                         Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz
+CPU family:                         6
+Model:                              85
+Thread(s) per core:                 2
+Core(s) per socket:                 8
+Socket(s):                          2
+Stepping:                           7
+CPU max MHz:                        3200.0000
+CPU min MHz:                        800.0000
+BogoMIPS:                           4200.00
+Flags:                              fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cdp_l3 invpcid_single intel_ppin ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm mpx rdt_a avx512f avx512dq rdseed adx smap clflushopt clwb intel_pt avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local dtherm ida arat pln pts hwp hwp_act_window hwp_epp hwp_pkg_req pku ospke avx512_vnni md_clear flush_l1d arch_capabilities
+Virtualization:                     VT-x
+L1d cache:                          512 KiB (16 instances)
+L1i cache:                          512 KiB (16 instances)
+L2 cache:                           16 MiB (16 instances)
+L3 cache:                           22 MiB (2 instances)
+NUMA node(s):                       2
+NUMA node0 CPU(s):                  0-7,16-23
+NUMA node1 CPU(s):                  8-15,24-31
+Vulnerability Gather data sampling: Mitigation; Microcode
+Vulnerability Itlb multihit:        KVM: Mitigation: VMX disabled
+Vulnerability L1tf:                 Not affected
+Vulnerability Mds:                  Not affected
+Vulnerability Meltdown:             Not affected
+Vulnerability Mmio stale data:      Mitigation; Clear CPU buffers; SMT vulnerable
+Vulnerability Retbleed:             Mitigation; Enhanced IBRS
+Vulnerability Spec rstack overflow: Not affected
+Vulnerability Spec store bypass:    Mitigation; Speculative Store Bypass disabled via prctl and seccomp
+Vulnerability Spectre v1:           Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:           Mitigation; Enhanced IBRS, IBPB conditional, RSB filling, PBRSB-eIBRS SW sequence
+Vulnerability Srbds:                Not affected
+Vulnerability Tsx async abort:      Mitigation; TSX disabled
+
+Versions of relevant libraries:
+[pip3] numpy==1.26.4
+[pip3] torch==2.2.2
+[pip3] torchaudio==2.2.2
+[pip3] torchdiffeq==0.2.3
+[pip3] torchmetrics==1.3.2
+[pip3] torchvision==0.17.2
+[pip3] triton==2.2.0
+[conda] numpy                     1.26.4          py310hb13e2d6_0    conda-forge
+[conda] torch                     2.2.2                    pypi_0    pypi
+[conda] torchaudio                2.2.2                    pypi_0    pypi
+[conda] torchdiffeq               0.2.3                    pypi_0    pypi
+[conda] torchvision               0.17.2                   pypi_0    pypi
+[conda] triton                    2.2.0                    pypi_0    pypi
+2024-05-03 14:35:08,359 [INFO] - {'BASE': [''], 'NAME': '', 'DATA_DIR': '', 'DIST_BACKEND': 'gloo', 'GPUS': [3], 'MULTIPROCESSING_DISTRIBUTED': True, 'OUTPUT_DIR': 'output', 'PIN_MEMORY': True, 'PRINT_FREQ': 500, 'RANK': 0, 'VERBOSE': True, 'WORKERS': 0, 'MODEL_SUMMARY': False, 'DATASET': {'DATASET': 'imagenet', 'DATA_FORMAT': 'jpg', 'ROOT': 'DATASET/imagenet', 'TEST_SET': 'val', 'TRAIN_SET': 'train'}, 'AMP': {'ENABLED': True, 'MEMORY_FORMAT': 'nchw'}, 'CUDNN': {'BENCHMARK': True, 'DETERMINISTIC': False, 'ENABLED': True}, 'MODEL': {'NAME': 'cls_cvt', 'INIT_WEIGHTS': True, 'PRETRAINED': '', 'PRETRAINED_LAYERS': ['*'], 'NUM_CLASSES': 4, 'SPEC': {'INIT': 'trunc_norm', 'NUM_STAGES': 3, 'PATCH_SIZE': [7, 3, 3], 'PATCH_STRIDE': [4, 2, 2], 'PATCH_PADDING': [2, 1, 1], 'DIM_EMBED': [64, 192, 384], 'NUM_HEADS': [1, 3, 6], 'DEPTH': [1, 4, 16], 'MLP_RATIO': [4.0, 4.0, 4.0], 'ATTN_DROP_RATE': [0.0, 0.0, 0.0], 'DROP_RATE': [0.0, 0.0, 0.0], 'DROP_PATH_RATE': [0.0, 0.0, 0.1], 'QKV_BIAS': [True, True, True], 'CLS_TOKEN': [False, False, True], 'POS_EMBED': [False, False, False], 'QKV_PROJ_METHOD': ['dw_bn', 'dw_bn', 'dw_bn'], 'KERNEL_QKV': [3, 3, 3], 'PADDING_KV': [1, 1, 1], 'STRIDE_KV': [2, 2, 2], 'PADDING_Q': [1, 1, 1], 'STRIDE_Q': [1, 1, 1]}}, 'LOSS': {'LABEL_SMOOTHING': 0.1, 'LOSS': 'softmax'}, 'INPUT': {'MEAN': [0.485, 0.456, 0.406], 'STD': [0.229, 0.224, 0.225]}, 'AUG': {'SCALE': (0.08, 1.0), 'RATIO': (0.75, 1.3333333333333333), 'COLOR_JITTER': [0.4, 0.4, 0.4, 0.1, 0.0], 'GRAY_SCALE': 0.0, 'GAUSSIAN_BLUR': 0.0, 'DROPBLOCK_LAYERS': [3, 4], 'DROPBLOCK_KEEP_PROB': 1.0, 'DROPBLOCK_BLOCK_SIZE': 7, 'MIXUP_PROB': 1.0, 'MIXUP': 0.8, 'MIXCUT': 1.0, 'MIXCUT_MINMAX': [], 'MIXUP_SWITCH_PROB': 1.0, 'MIXUP_MODE': 'batch', 'MIXCUT_AND_MIXUP': False, 'INTERPOLATION': 2, 'TIMM_AUG': {'USE_LOADER': False, 'USE_TRANSFORM': True, 'RE_COUNT': 1, 'RE_MODE': 'pixel', 'RE_SPLIT': False, 'RE_PROB': 0.25, 'AUTO_AUGMENT': 'rand-m9-mstd0.5-inc1', 'HFLIP': 0.5, 'VFLIP': 0.0, 'COLOR_JITTER': 0.4, 'INTERPOLATION': 'bicubic'}}, 'TRAIN': {'AUTO_RESUME': True, 'CHECKPOINT': '', 'LR_SCHEDULER': {'METHOD': 'timm', 'ARGS': {'sched': 'cosine', 'warmup_epochs': 5, 'warmup_lr': 1e-06, 'min_lr': 1e-05, 'cooldown_epochs': 10, 'decay_rate': 0.1}}, 'SCALE_LR': True, 'LR': 0.000125, 'OPTIMIZER': 'adamW', 'WD': 0.1, 'WITHOUT_WD_LIST': ['bn', 'bias', 'ln'], 'NESTEROV': True, 'GAMMA1': 0.99, 'MOMENTUM': 0.9, 'GAMMA2': 0.0, 'BEGIN_EPOCH': 0, 'END_EPOCH': 150, 'IMAGE_SIZE': [224, 224], 'BATCH_SIZE_PER_GPU': 32, 'SHUFFLE': True, 'EVAL_BEGIN_EPOCH': 0, 'DETECT_ANOMALY': False, 'CLIP_GRAD_NORM': 0.0, 'SAVE_ALL_MODELS': False}, 'TEST': {'BATCH_SIZE_PER_GPU': 32, 'CENTER_CROP': False, 'IMAGE_SIZE': [224, 224], 'INTERPOLATION': 3, 'MODEL_FILE': 'shared_data/model_best.pth', 'REAL_LABELS': False, 'VALID_LABELS': ''}, 'FINETUNE': {'FINETUNE': False, 'USE_TRAIN_AUG': True, 'BASE_LR': 0.003, 'BATCH_SIZE': 512, 'EVAL_EVERY': 3000, 'TRAIN_MODE': True, 'FROZEN_LAYERS': [], 'LR_SCHEDULER': {'DECAY_TYPE': 'step'}}, 'DEBUG': {'DEBUG': True}, 'SWA': {'ENABLED': True, 'START_EPOCH': 50, 'SWA_LR': 0.001, 'SWA_FREQUENCY': 5}}
+2024-05-03 14:35:08,368 [INFO] - => saving config into: output/imagenet/config.yaml
+2024-05-03 14:35:08,405 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:08,417 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:08,423 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:08,430 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:08,450 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:08,457 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:08,463 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:08,471 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:08,549 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:08,561 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:08,569 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:08,650 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:08,701 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:08,710 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:08,757 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:08,767 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:08,775 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:08,856 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:08,866 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:08,874 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:08,957 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:08,969 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:08,976 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,055 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,064 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,074 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,152 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,161 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,169 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,177 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,255 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,265 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,272 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,355 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,370 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,379 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,457 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,467 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,475 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,554 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,565 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,575 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,656 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,666 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,675 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,753 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,764 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,777 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,854 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,864 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,873 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,881 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,953 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:09,964 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:09,973 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,057 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:10,068 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,079 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:10,148 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,157 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:10,544 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,553 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:10,560 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,567 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:10,573 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,649 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:10,657 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,667 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:10,674 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,768 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:10,775 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,793 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:10,800 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,862 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:10,952 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,971 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:10,979 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:10,990 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,052 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,067 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,076 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,172 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,183 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,204 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,209 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,267 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,351 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,368 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,378 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,387 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,453 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,468 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,477 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,567 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,576 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,658 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,668 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,675 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,755 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,767 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,773 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,853 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,865 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,877 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,955 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:11,979 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:11,985 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,063 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,071 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,148 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,156 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,166 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,172 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,262 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,270 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,283 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,358 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,381 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,389 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,464 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,474 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,559 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,569 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,581 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,653 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,667 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,675 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,754 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,760 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,778 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,784 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,873 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,880 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,953 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,964 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:12,977 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:12,982 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,058 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,066 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,162 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,173 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,194 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,255 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,276 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,352 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,365 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,375 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,385 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,461 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,471 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,479 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,561 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,568 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,669 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,676 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,690 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,752 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,764 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,772 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,848 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,860 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,869 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,950 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:13,965 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:13,974 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,070 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,078 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,091 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,150 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,163 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,172 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,250 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,260 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,269 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,354 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,367 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,375 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,449 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,457 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,478 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,560 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,574 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,581 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,660 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,667 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,750 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,761 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,774 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,780 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,869 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,877 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,957 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:14,967 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:14,979 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,056 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,073 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,082 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,161 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,170 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,259 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,270 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,286 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,350 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,373 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,381 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,460 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,472 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,481 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,554 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,566 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,572 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,657 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,668 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,684 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,757 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,784 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,850 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,860 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,866 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,949 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:15,958 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:15,971 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,056 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,068 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,075 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,164 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,171 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,182 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,250 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,263 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,272 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,348 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,358 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,448 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,458 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,470 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,551 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,564 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,571 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,654 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,661 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,670 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,750 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,761 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,768 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,779 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,853 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,863 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,869 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,963 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:16,969 [INFO] - => init weight of Linear from trunc norm
+2024-05-03 14:35:16,981 [INFO] - => init bias of Linear to zeros
+2024-05-03 14:35:17,141 [INFO] - => use timm transform for training
